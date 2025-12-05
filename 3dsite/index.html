@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>3D Interaktiv Sayt</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="logo">3D<span>World</span></div>
+            <ul class="nav-menu">
+                <li><a href="#home" class="nav-link">Asosiy</a></li>
+                <li><a href="#gallery" class="nav-link">Galereya</a></li>
+                <li><a href="#features" class="nav-link">Imkoniyatlar</a></li>
+                <li><a href="#contact" class="nav-link">Aloqa</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Hero Section with 3D Canvas -->
+    <section id="home" class="hero">
+        <canvas id="canvas3d"></canvas>
+        <div class="hero-overlay"></div>
+        <div class="hero-content">
+            <h1 class="hero-title" data-text="3D Dunyo">3D Dunyo</h1>
+            <p class="hero-subtitle">Interaktiv 3D tajribalar va animatsiyalar</p>
+            <div class="hero-buttons">
+                <button class="btn btn-primary" id="exploreBtn">Kashf qilish</button>
+                <button class="btn btn-secondary" id="rotateBtn">Aylantirish</button>
+            </div>
+        </div>
+        <div class="controls-info">
+            <p>🖱️ Sichqoncha bilan aylantirishingiz mumkin</p>
+        </div>
+    </section>
+
+    <!-- Gallery Section -->
+    <section id="gallery" class="gallery">
+        <div class="container">
+            <h2 class="section-title">3D Galereya</h2>
+            <div class="gallery-grid">
+                <div class="gallery-item" data-shape="cube">
+                    <div class="gallery-icon">🎲</div>
+                    <h3>Kub</h3>
+                    <p>Klassik 3D shakl</p>
+                </div>
+                <div class="gallery-item" data-shape="sphere">
+                    <div class="gallery-icon">⚽</div>
+                    <h3>Shar</h3>
+                    <p>Yumaloq 3D ob'ekt</p>
+                </div>
+                <div class="gallery-item" data-shape="torus">
+                    <div class="gallery-icon">🍩</div>
+                    <h3>Torus</h3>
+                    <p>Halqasimon shakl</p>
+                </div>
+                <div class="gallery-item" data-shape="cone">
+                    <div class="gallery-icon">🔺</div>
+                    <h3>Konus</h3>
+                    <p>Piramida shakli</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Features Section -->
+    <section id="features" class="features">
+        <div class="container">
+            <h2 class="section-title">Imkoniyatlar</h2>
+            <div class="features-grid">
+                <div class="feature-card">
+                    <div class="feature-icon">🎨</div>
+                    <h3>Interaktiv Dizayn</h3>
+                    <p>Real vaqtda 3D ob'ektlar bilan o'zaro aloqa</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">⚡</div>
+                    <h3>Yuqori Tezlik</h3>
+                    <p>Optimallashtirilgan va tez yuklanuvchi</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">🌈</div>
+                    <h3>Ranglar Palitrasi</h3>
+                    <p>Jonli va chiroyli ranglar</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">🎯</div>
+                    <h3>Animatsiyalar</h3>
+                    <p>Silliq va professional animatsiyalar</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact">
+        <div class="container">
+            <h2 class="section-title">Bog'lanish</h2>
+            <div class="contact-wrapper">
+                <form class="contact-form" id="contactForm">
+                    <div class="form-group">
+                        <input type="text" placeholder="Ismingiz" required class="form-input">
+                    </div>
+                    <div class="form-group">
+                        <input type="email" placeholder="Email manzilingiz" required class="form-input">
+                    </div>
+                    <div class="form-group">
+                        <textarea placeholder="Xabaringiz" rows="5" required class="form-input"></textarea>
+                    </div>
+                    <button type="submit" class="btn btn-primary btn-full">Yuborish</button>
+                </form>
+                <div class="contact-info">
+                    <div class="info-card">
+                        <div class="info-icon">📧</div>
+                        <h4>Email</h4>
+                        <p>info@3dworld.uz</p>
+                    </div>
+                    <div class="info-card">
+                        <div class="info-icon">📱</div>
+                        <h4>Telefon</h4>
+                        <p>+998 90 123 45 67</p>
+                    </div>
+                    <div class="info-card">
+                        <div class="info-icon">📍</div>
+                        <h4>Manzil</h4>
+                        <p>Toshkent, O'zbekiston</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <p>&copy; 2024 3D World. Barcha huquqlar himoyalangan.</p>
+            <div class="social-links">
+                <a href="#" class="social-link">Facebook</a>
+                <a href="#" class="social-link">Instagram</a>
+                <a href="#" class="social-link">Telegram</a>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Three.js Library -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+    <!-- Main JavaScript -->
+    <script src="main.js"></script>
+</body>
+</html>
